@@ -1,0 +1,6 @@
+{
+  "name": "Hisab Daily",
+  "description": "A beautiful, premium mobile-first app for daily accounting, expense tracking, and tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
